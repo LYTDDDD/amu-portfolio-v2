@@ -1,0 +1,23 @@
+---
+import { getCollection } from "astro:content";
+import ArchiveList from "../components/ArchiveList.astro";
+import EmptyState from "../components/EmptyState.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const entries = await getCollection("explorations");
+---
+
+<BaseLayout title="探索" description="Amu 正在推进的想法与实验。">
+  <section class="page-heading">
+    <h1>探索</h1>
+    <p class="lead">这里会记录正在形成中的想法、实验和阶段性进展。</p>
+  </section>
+
+  {
+    entries.length > 0 ? (
+      <ArchiveList entries={entries} />
+    ) : (
+      <EmptyState title="探索正在准备中" message="第一版先保留探索入口，后续会加入真实实验记录。" />
+    )
+  }
+</BaseLayout>

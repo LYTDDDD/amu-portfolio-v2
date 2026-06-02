@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { profile } from "../data/profile";
+---
+
+<BaseLayout title="关于" description="关于 Amu 的个人介绍。">
+  <section class="page-heading">
+    <p class="eyebrow">{profile.identity}</p>
+    <h1>{profile.name}</h1>
+    <p class="lead">{profile.supporting}</p>
+  </section>
+
+  <section class="section-card" aria-labelledby="about-intro">
+    <h2 id="about-intro">关于我</h2>
+    <p>{profile.intro}</p>
+  </section>
+
+  <section class="section-card" aria-labelledby="about-contact">
+    <h2 id="about-contact">联系</h2>
+    <p>{profile.contactStatus}</p>
+  </section>
+</BaseLayout>
