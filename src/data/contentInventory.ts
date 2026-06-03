@@ -23,3 +23,14 @@ export const INVENTORY_STATUSES: readonly InventoryStatus[] = [
 
 export const isReady = (item: ContentInventoryItem): boolean => item.status === "ready";
 export const isPubliclyUsable = (item: ContentInventoryItem): boolean => item.isPubliclyUsable;
+
+export const isPublishable = (item: ContentInventoryItem): boolean => {
+  return (
+    item.status === "ready" &&
+    item.isPubliclyUsable === true &&
+    item.title.trim() !== "" &&
+    item.summary.trim() !== "" &&
+    item.sourceNote.trim() !== ""
+  );
+};
+
