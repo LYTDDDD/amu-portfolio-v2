@@ -34,6 +34,21 @@ const sections = [
     linkText: "查看关于页",
   },
 ];
+
+const statusSteps = [
+  {
+    label: "入口已建立",
+    text: "作品、探索、笔记、关于和联系区域已经可以访问。",
+  },
+  {
+    label: "内容在核对",
+    text: "真实项目、实验记录和笔记主题会先经过事实与素材盘点。",
+  },
+  {
+    label: "不虚构填充",
+    text: "没有来源依据的内容不会被包装成作品或经历。",
+  },
+];
 ---
 
 <BaseLayout>
@@ -41,6 +56,26 @@ const sections = [
     <p class="eyebrow">{profile.identity}</p>
     <h1 id="home-title">{profile.tagline}</h1>
     <p class="lead">{profile.supporting}</p>
+  </section>
+
+  <section class="status-panel" aria-labelledby="status-title">
+    <div>
+      <p class="eyebrow">当前阶段</p>
+      <h2 id="status-title">先把档案入口做稳，再放入真实内容。</h2>
+      <p>
+        这一版保留空状态，是为了避免用占位作品或未经确认的旧内容填充页面。
+      </p>
+    </div>
+    <ol>
+      {
+        statusSteps.map((step) => (
+          <li>
+            <strong>{step.label}</strong>
+            <span>{step.text}</span>
+          </li>
+        ))
+      }
+    </ol>
   </section>
 
   <section class="section-grid" aria-label="主页内容入口">

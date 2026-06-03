@@ -125,6 +125,7 @@ const pageTitle = title === "Amu - 个人创作档案" ? title : `${title} | Amu
 
   .hero,
   .page-heading,
+  .status-panel,
   .section-card,
   .empty-state,
   .archive-list article {
@@ -152,6 +153,46 @@ const pageTitle = title === "Amu - 个人创作档案" ? title : `${title} | Amu
     display: grid;
     gap: 1rem;
     margin-top: 1rem;
+  }
+
+  .status-panel {
+    display: grid;
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+
+  .status-panel h2 {
+    font-size: 1.5rem;
+    line-height: 1.25;
+    margin: 0 0 0.75rem;
+  }
+
+  .status-panel p {
+    color: var(--muted);
+    margin: 0;
+  }
+
+  .status-panel ol {
+    display: grid;
+    gap: 0.75rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .status-panel li {
+    border-top: 1px solid var(--line);
+    display: grid;
+    gap: 0.25rem;
+    padding-top: 0.75rem;
+  }
+
+  .status-panel strong {
+    color: var(--text);
+  }
+
+  .status-panel span {
+    color: var(--muted);
   }
 
   .section-card {
