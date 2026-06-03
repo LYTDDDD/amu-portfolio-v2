@@ -14,4 +14,4 @@
 
 - [x] 3.1 明确哪些可公开条目可以写入 Astro 内容集合
 - [x] 3.2 为未来 `/work`、`/explorations`、`/notes` 列表和详情页读取清单预留稳定字段
-- [ ] 3.3 运行 `npm run build` 验证当前站点仍可构建
+- [x] 3.3 运行 `npm run build` 验证当前站点仍可构建
