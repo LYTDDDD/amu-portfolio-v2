@@ -1,6 +1,7 @@
 ---
 change: portfolio-empty-state-guidance
-status: draft
+archived-with: 2026-06-03-portfolio-empty-state-guidance
+status: final
 ---
 
 # Portfolio Empty State Guidance Design

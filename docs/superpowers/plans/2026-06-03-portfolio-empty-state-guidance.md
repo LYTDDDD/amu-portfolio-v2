@@ -1,6 +1,7 @@
 ---
 change: portfolio-empty-state-guidance
 design-doc: docs/superpowers/specs/2026-06-03-portfolio-empty-state-guidance-design.md
+archived-with: 2026-06-03-portfolio-empty-state-guidance
 ---
 
 # Portfolio Empty State Guidance Plan
