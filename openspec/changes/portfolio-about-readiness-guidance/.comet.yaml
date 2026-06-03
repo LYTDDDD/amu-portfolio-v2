@@ -1,0 +1,14 @@
+workflow: tweak
+phase: build
+build_mode: direct
+isolation: branch
+verify_mode: light
+base_ref: cfdc9753ae7b6eb272813e3ce32b3e731dc38c92
+design_doc: null
+plan: null
+verify_result: pending
+verification_report: null
+branch_status: pending
+created_at: 2026-06-03
+verified_at: null
+archived: false
