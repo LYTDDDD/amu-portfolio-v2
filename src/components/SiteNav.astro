@@ -6,11 +6,32 @@ const links = [
   { href: "/notes", label: "笔记" },
   { href: "/about", label: "关于" },
 ];
+
+const currentPath = Astro.url.pathname.replace(/\/$/, "") || "/";
+
+const isCurrentLink = (href: string) => {
+  const normalizedHref = href.replace(/\/$/, "") || "/";
+  return currentPath === normalizedHref;
+};
 ---
 
 <nav class="site-nav" aria-label="主导航">
   <a class="brand" href="/">Amu</a>
   <div class="nav-links">
-    {links.map((link) => <a href={link.href}>{link.label}</a>)}
+    {
+      links.map((link) => {
+        const isCurrent = isCurrentLink(link.href);
+
+        return (
+          <a
+            class:list={["nav-link", { "nav-link--current": isCurrent }]}
+            href={link.href}
+            aria-current={isCurrent ? "page" : undefined}
+          >
+            {link.label}
+          </a>
+        );
+      })
+    }
   </div>
 </nav>
