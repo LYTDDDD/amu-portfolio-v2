@@ -1,6 +1,7 @@
 ---
 change: portfolio-homepage-status-guidance
 design-doc: docs/superpowers/specs/2026-06-03-portfolio-homepage-status-guidance-design.md
+archived-with: 2026-06-03-portfolio-homepage-status-guidance
 ---
 
 # Portfolio Homepage Status Guidance Plan

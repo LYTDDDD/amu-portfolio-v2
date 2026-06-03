@@ -1,6 +1,7 @@
 ---
 change: portfolio-homepage-status-guidance
-status: draft
+archived-with: 2026-06-03-portfolio-homepage-status-guidance
+status: final
 ---
 
 # Portfolio Homepage Status Guidance Design
