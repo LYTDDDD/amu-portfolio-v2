@@ -1,0 +1,16 @@
+workflow: tweak
+phase: build
+build_mode: direct
+isolation: branch
+verify_mode: light
+base_ref: b1bbf9f9d099bfe6307805d8ff39b0fd50e2acf7
+design_doc: null
+plan: null
+verify_result: pending
+verification_report: null
+branch_status: pending
+created_at: 2026-06-03
+verified_at: null
+archived: false
+build_command: cmd.exe /c npm run build
+verify_command: cmd.exe /c npm run build

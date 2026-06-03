@@ -219,6 +219,22 @@ const pageTitle = title === "Amu - 个人创作档案" ? title : `${title} | Amu
     margin: 0;
   }
 
+  .entry-link {
+    align-self: start;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--accent);
+    display: inline-flex;
+    font-weight: 700;
+    padding: 0.45rem 0.7rem;
+    text-decoration: none;
+  }
+
+  .entry-link:hover {
+    border-color: var(--accent);
+    color: var(--text);
+  }
+
   .empty-state__list {
     color: var(--muted);
     margin: 1rem 0 0;
