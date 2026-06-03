@@ -1,0 +1,33 @@
+---
+interface Entry {
+  slug: string;
+  data: {
+    title: string;
+    summary: string;
+    date?: Date;
+    status?: string;
+  };
+}
+
+interface Props {
+  entries: Entry[];
+}
+
+const { entries } = Astro.props;
+---
+
+<ul class="archive-list">
+  {
+    entries.map((entry) => (
+      <li>
+        <article>
+          <p class="eyebrow">
+            {entry.data.status ?? entry.data.date?.toLocaleDateString("zh-CN")}
+          </p>
+          <h2>{entry.data.title}</h2>
+          <p>{entry.data.summary}</p>
+        </article>
+      </li>
+    ))
+  }
+</ul>

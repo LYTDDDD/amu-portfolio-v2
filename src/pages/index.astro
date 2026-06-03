@@ -1,17 +1,92 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { profile } from "../data/profile";
 
+const sections = [
+  {
+    title: "精选作品",
+    body: "作品内容正在整理中。第一版先建立清晰可靠的展示入口。",
+    href: "/work",
+    linkText: "前往作品页",
+  },
+  {
+    title: "当前探索",
+    body: "探索记录正在准备中，用来呈现想法从雏形到结果的过程。",
+    href: "/explorations",
+    linkText: "前往探索页",
+  },
+  {
+    title: "个人介绍",
+    body: profile.intro,
+    href: "/about",
+    linkText: "了解 Amu",
+  },
+  {
+    title: "笔记",
+    body: "笔记内容正在整理中，后续会记录设计、代码、AI 工作流与成长复盘。",
+    href: "/notes",
+    linkText: "前往笔记页",
+  },
+  {
+    title: "联系方式",
+    body: profile.contactStatus,
+    href: "/about",
+    linkText: "查看关于页",
+  },
+];
+
+const statusSteps = [
+  {
+    label: "入口已建立",
+    text: "作品、探索、笔记、关于和联系区域已经可以访问。",
+  },
+  {
+    label: "内容在核对",
+    text: "真实项目、实验记录和笔记主题会先经过事实与素材盘点。",
+  },
+  {
+    label: "不虚构填充",
+    text: "没有来源依据的内容不会被包装成作品或经历。",
+  },
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout>
+  <section class="hero" aria-labelledby="home-title">
+    <p class="eyebrow">{profile.identity}</p>
+    <h1 id="home-title">{profile.tagline}</h1>
+    <p class="lead">{profile.supporting}</p>
+  </section>
+
+  <section class="status-panel" aria-labelledby="status-title">
+    <div>
+      <p class="eyebrow">当前阶段</p>
+      <h2 id="status-title">先把档案入口做稳，再放入真实内容。</h2>
+      <p>
+        这一版保留空状态，是为了避免用占位作品或未经确认的旧内容填充页面。
+      </p>
+    </div>
+    <ol>
+      {
+        statusSteps.map((step) => (
+          <li>
+            <strong>{step.label}</strong>
+            <span>{step.text}</span>
+          </li>
+        ))
+      }
+    </ol>
+  </section>
+
+  <section class="section-grid" aria-label="主页内容入口">
+    {
+      sections.map((section) => (
+        <article class="section-card">
+          <h2>{section.title}</h2>
+          <p>{section.body}</p>
+          <a class="entry-link" href={section.href}>{section.linkText}</a>
+        </article>
+      ))
+    }
+  </section>
+</BaseLayout>

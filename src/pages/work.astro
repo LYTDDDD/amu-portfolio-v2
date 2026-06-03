@@ -1,0 +1,31 @@
+---
+import { getCollection } from "astro:content";
+import ArchiveList from "../components/ArchiveList.astro";
+import EmptyState from "../components/EmptyState.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const entries = await getCollection("work");
+---
+
+<BaseLayout title="作品" description="Amu 的精选作品索引。">
+  <section class="page-heading">
+    <h1>作品</h1>
+    <p class="lead">这里会整理已经完成或值得展示的代表作品。</p>
+  </section>
+
+  {
+    entries.length > 0 ? (
+      <ArchiveList entries={entries} />
+    ) : (
+      <EmptyState
+        title="作品正在整理中"
+        message="第一版先建立作品入口，真实作品会在完成内容盘点后加入。"
+        items={[
+          "确认项目事实、完成时间和可公开范围。",
+          "整理可展示的截图、链接或过程材料。",
+          "只发布有来源依据的作品说明，不用占位项目填充页面。",
+        ]}
+      />
+    )
+  }
+</BaseLayout>

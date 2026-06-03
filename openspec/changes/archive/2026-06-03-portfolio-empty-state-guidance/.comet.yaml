@@ -1,0 +1,15 @@
+workflow: full
+phase: archive
+build_mode: direct
+isolation: branch
+verify_mode: light
+base_ref: 7c52a14df80b6c62dccd06a2f518937359b4dbf1
+design_doc: docs/superpowers/specs/2026-06-03-portfolio-empty-state-guidance-design.md
+plan: docs/superpowers/plans/2026-06-03-portfolio-empty-state-guidance.md
+verify_result: pass
+verification_report: docs/superpowers/reports/2026-06-03-portfolio-empty-state-guidance-verify.md
+branch_status: handled
+created_at: 2026-06-03
+verified_at: 2026-06-03
+archived: true
+direct_override: true

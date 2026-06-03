@@ -1,0 +1,31 @@
+---
+import { getCollection } from "astro:content";
+import ArchiveList from "../components/ArchiveList.astro";
+import EmptyState from "../components/EmptyState.astro";
+import BaseLayout from "../layouts/BaseLayout.astro";
+
+const entries = await getCollection("notes");
+---
+
+<BaseLayout title="笔记" description="Amu 关于设计、代码、AI 与成长的笔记。">
+  <section class="page-heading">
+    <h1>笔记</h1>
+    <p class="lead">这里会沉淀设计、代码、AI 工作流与项目复盘。</p>
+  </section>
+
+  {
+    entries.length > 0 ? (
+      <ArchiveList entries={entries} />
+    ) : (
+      <EmptyState
+        title="笔记正在整理中"
+        message="第一版先保留笔记入口，后续会加入真实记录。"
+        items={[
+          "先整理设计、代码、AI 工作流与项目复盘主题。",
+          "核对事实、上下文和可公开表达。",
+          "只发布能帮助访客理解思考方式的笔记。",
+        ]}
+      />
+    )
+  }
+</BaseLayout>

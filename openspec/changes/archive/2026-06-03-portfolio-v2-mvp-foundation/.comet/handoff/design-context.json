@@ -1,0 +1,16 @@
+{
+  "change": "portfolio-v2-mvp-foundation",
+  "phase": "design",
+  "mode": "compact",
+  "canonical_spec": "openspec",
+  "generated_by": "comet-handoff.sh",
+  "context_hash": "a5d1eb85e788cd1722d2c0a7ce71073633308055d29fa34a7daf0287fbe97a78",
+  "files": [
+    { "path": "openspec/changes/portfolio-v2-mvp-foundation/proposal.md", "sha256": "589ec9b898d9c458e7492c48657aac3f12b9333d779795110ae26c08a4a6ace0" },
+    { "path": "openspec/changes/portfolio-v2-mvp-foundation/design.md", "sha256": "730504688a422b54d9053b329b83dd627d0938c0740ccd5c8f244406d0cec429" },
+    { "path": "openspec/changes/portfolio-v2-mvp-foundation/tasks.md", "sha256": "521cab3f8215b130cf01e73d62cea0b8daba87e8282dbacac5bd6b65c1c14c57" },
+    { "path": "openspec/changes/portfolio-v2-mvp-foundation/specs/homepage-orientation/spec.md", "sha256": "9a5bad2256ded42c41e50b5b444f1a8f5eb98f576022dbca1ab92e678fad4b22" },
+    { "path": "openspec/changes/portfolio-v2-mvp-foundation/specs/portfolio-content-model/spec.md", "sha256": "4f09dd49f8d610a960332642f0738103ac7e81291794021430f92c8320b781fc" },
+    { "path": "openspec/changes/portfolio-v2-mvp-foundation/specs/public-site-structure/spec.md", "sha256": "1031093cbcad062897726a1709ca11a232389067218201bf5ddd0eaf961f22da" }
+  ]
+}
