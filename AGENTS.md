@@ -9,6 +9,7 @@
 - 必须使用非交互模式 `-p`，不要使用 `-i`，避免交互模式卡住。
 - 每次调用都必须添加 `--print-timeout`。
 - 复杂任务拆成小步骤，每步单独调用一次 `agy.exe -p`。
+- Antigravity CLI 协作只使用 Gemini 3.5 Flash。当前 `agy.exe --help` 未暴露 `--model` 参数时，必须在 prompt 首句写明 `Use Gemini 3.5 Flash only.`，并在派发后检查 transcript，确认执行方没有偏离该约束。
 - 在 PowerShell 中优先直接执行 `agy.exe`；当前环境下 `Get-Command agy.exe` 可发现命令。
 - 带 `--add-dir` 调用会把项目目录上下文交给外部服务；执行前必须确认用户明确授权该次调用。
 
