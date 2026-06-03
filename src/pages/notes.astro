@@ -17,7 +17,15 @@ const entries = await getCollection("notes");
     entries.length > 0 ? (
       <ArchiveList entries={entries} />
     ) : (
-      <EmptyState title="笔记正在整理中" message="第一版先保留笔记入口，后续会加入真实记录。" />
+      <EmptyState
+        title="笔记正在整理中"
+        message="第一版先保留笔记入口，后续会加入真实记录。"
+        items={[
+          "先整理设计、代码、AI 工作流与项目复盘主题。",
+          "核对事实、上下文和可公开表达。",
+          "只发布能帮助访客理解思考方式的笔记。",
+        ]}
+      />
     )
   }
 </BaseLayout>

@@ -17,7 +17,15 @@ const entries = await getCollection("explorations");
     entries.length > 0 ? (
       <ArchiveList entries={entries} />
     ) : (
-      <EmptyState title="探索正在准备中" message="第一版先保留探索入口，后续会加入真实实验记录。" />
+      <EmptyState
+        title="探索正在准备中"
+        message="第一版先保留探索入口，后续会加入真实实验记录。"
+        items={[
+          "记录正在验证的问题，而不把想法包装成完成品。",
+          "保留实验过程、阶段结果和下一步判断。",
+          "等材料足够清楚后，再公开成可追踪的探索条目。",
+        ]}
+      />
     )
   }
 </BaseLayout>
