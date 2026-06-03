@@ -34,3 +34,22 @@ export const isPublishable = (item: ContentInventoryItem): boolean => {
   );
 };
 
+export interface ContentGap {
+  kind: ContentKind;
+  description: string;
+}
+
+export const contentGaps: readonly ContentGap[] = [
+  {
+    kind: "work",
+    description: "Real source materials and content drafts are still needed before publication.",
+  },
+  {
+    kind: "exploration",
+    description: "Real source materials and content drafts are still needed before publication.",
+  },
+  {
+    kind: "note",
+    description: "Real source materials and content drafts are still needed before publication.",
+  },
+];
