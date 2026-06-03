@@ -1,3 +1,7 @@
+## Purpose
+
+定义个人作品集公开站点的路由、共享导航、基础无障碍行为和联系入口。
+
 ## Requirements
 
 ### Requirement: 公开档案路由可访问

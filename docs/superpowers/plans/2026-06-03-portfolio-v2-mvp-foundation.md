@@ -2,7 +2,7 @@
 change: portfolio-v2-mvp-foundation
 design-doc: docs/superpowers/specs/2026-06-03-portfolio-v2-mvp-foundation-design.md
 base-ref: d5405a5a5afa2f940e00dba9f145c21f215a7a18
-archived-with: portfolio-v2-mvp-foundation
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 # Portfolio V2 MVP Foundation Implementation Plan
@@ -15,6 +15,7 @@ archived-with: portfolio-v2-mvp-foundation
 
 **Tech Stack:** Astro 6.4.2, TypeScript, Astro Content Collections, CSS in Astro components.
 
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 ## 文件结构
@@ -152,6 +153,7 @@ git commit -m "feat: add portfolio content foundation"
 创建 `src/components/SiteNav.astro`：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 const links = [
   { href: "/", label: "首页" },
@@ -160,6 +162,7 @@ const links = [
   { href: "/notes", label: "笔记" },
   { href: "/about", label: "关于" },
 ];
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <nav class="site-nav" aria-label="主导航">
@@ -175,6 +178,7 @@ const links = [
 创建 `src/components/EmptyState.astro`：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 interface Props {
   title: string;
@@ -182,6 +186,7 @@ interface Props {
 }
 
 const { title, message } = Astro.props;
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <section class="empty-state" aria-label={title}>
@@ -195,6 +200,7 @@ const { title, message } = Astro.props;
 创建 `src/components/ArchiveList.astro`：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 interface Entry {
   slug: string;
@@ -211,6 +217,7 @@ interface Props {
 }
 
 const { entries } = Astro.props;
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <ul class="archive-list">
@@ -235,6 +242,7 @@ const { entries } = Astro.props;
 创建 `src/layouts/BaseLayout.astro`：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 import SiteNav from "../components/SiteNav.astro";
 import { profile } from "../data/profile";
@@ -250,6 +258,7 @@ const {
 } = Astro.props;
 
 const pageTitle = title === "Amu - 个人创作档案" ? title : `${title} | Amu`;
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <html lang="zh-CN">
@@ -486,6 +495,7 @@ git commit -m "feat: add shared portfolio layout"
 将 `src/pages/index.astro` 替换为：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { profile } from "../data/profile";
@@ -522,6 +532,7 @@ const sections = [
     linkText: "查看关于页",
   },
 ];
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <BaseLayout>
@@ -550,6 +561,7 @@ const sections = [
 创建 `src/pages/work.astro`：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 import { getCollection } from "astro:content";
 import ArchiveList from "../components/ArchiveList.astro";
@@ -557,6 +569,7 @@ import EmptyState from "../components/EmptyState.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const entries = await getCollection("work");
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <BaseLayout title="作品" description="Amu 的精选作品索引。">
@@ -578,6 +591,7 @@ const entries = await getCollection("work");
 创建 `src/pages/explorations.astro`：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 import { getCollection } from "astro:content";
 import ArchiveList from "../components/ArchiveList.astro";
@@ -585,6 +599,7 @@ import EmptyState from "../components/EmptyState.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const entries = await getCollection("explorations");
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <BaseLayout title="探索" description="Amu 正在推进的想法与实验。">
@@ -606,6 +621,7 @@ const entries = await getCollection("explorations");
 创建 `src/pages/notes.astro`：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 import { getCollection } from "astro:content";
 import ArchiveList from "../components/ArchiveList.astro";
@@ -613,6 +629,7 @@ import EmptyState from "../components/EmptyState.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
 const entries = await getCollection("notes");
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <BaseLayout title="笔记" description="Amu 关于设计、代码、AI 与成长的笔记。">
@@ -636,9 +653,11 @@ const entries = await getCollection("notes");
 创建 `src/pages/about.astro`：
 
 ```astro
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { profile } from "../data/profile";
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
 ---
 
 <BaseLayout title="关于" description="关于 Amu 的个人介绍。">

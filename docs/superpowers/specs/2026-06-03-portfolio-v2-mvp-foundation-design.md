@@ -2,8 +2,9 @@
 comet_change: portfolio-v2-mvp-foundation
 role: technical-design
 canonical_spec: openspec
-archived-with: portfolio-v2-mvp-foundation
 status: archived
+archived-with: 2026-06-03-portfolio-v2-mvp-foundation
+status: final
 ---
 
 # 个人创作档案 MVP 基础技术设计

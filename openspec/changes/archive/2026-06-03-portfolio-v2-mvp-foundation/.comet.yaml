@@ -11,6 +11,6 @@ verification_report: docs/superpowers/reports/2026-06-03-portfolio-v2-mvp-founda
 branch_status: handled
 created_at: 2026-06-03
 verified_at: 2026-06-03
-archived: false
+archived: true
 handoff_context: openspec/changes/portfolio-v2-mvp-foundation/.comet/handoff/design-context.json
 handoff_hash: a5d1eb85e788cd1722d2c0a7ce71073633308055d29fa34a7daf0287fbe97a78
