@@ -1,0 +1,16 @@
+workflow: full
+phase: archive
+build_mode: executing-plans
+isolation: branch
+verify_mode: full
+base_ref: d5405a5a5afa2f940e00dba9f145c21f215a7a18
+design_doc: docs/superpowers/specs/2026-06-03-portfolio-v2-mvp-foundation-design.md
+plan: docs/superpowers/plans/2026-06-03-portfolio-v2-mvp-foundation.md
+verify_result: pass
+verification_report: docs/superpowers/reports/2026-06-03-portfolio-v2-mvp-foundation-verify.md
+branch_status: handled
+created_at: 2026-06-03
+verified_at: 2026-06-03
+archived: false
+handoff_context: openspec/changes/portfolio-v2-mvp-foundation/.comet/handoff/design-context.json
+handoff_hash: a5d1eb85e788cd1722d2c0a7ce71073633308055d29fa34a7daf0287fbe97a78
