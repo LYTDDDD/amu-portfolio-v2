@@ -2,12 +2,22 @@
 interface Props {
   title: string;
   message: string;
+  items?: string[];
 }
 
-const { title, message } = Astro.props;
+const { title, message, items = [] } = Astro.props;
 ---
 
 <section class="empty-state" aria-label={title}>
   <h2>{title}</h2>
   <p>{message}</p>
+  {
+    items.length > 0 && (
+      <ul class="empty-state__list">
+        {items.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    )
+  }
 </section>
