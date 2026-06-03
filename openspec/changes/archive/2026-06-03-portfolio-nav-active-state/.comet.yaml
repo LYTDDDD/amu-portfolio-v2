@@ -1,16 +1,16 @@
 workflow: tweak
-phase: build
+phase: archive
 build_mode: direct
 isolation: branch
-verify_mode: light
+verify_mode: full
 base_ref: 64acfa8eb94cae9e6a4b287661621bf6c9301bad
 design_doc: null
 plan: null
-verify_result: pending
-verification_report: null
-branch_status: pending
+verify_result: pass
+verification_report: docs/superpowers/reports/2026-06-03-portfolio-nav-active-state-verify.md
+branch_status: handled
 created_at: 2026-06-03
-verified_at: null
-archived: false
+verified_at: 2026-06-03
+archived: true
 build_command: cmd.exe /c npm run build
 verify_command: cmd.exe /c npm run build
