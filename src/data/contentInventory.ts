@@ -34,6 +34,10 @@ export const isPublishable = (item: ContentInventoryItem): boolean => {
   );
 };
 
+export const getPublishableInventory = (): ContentInventoryItem[] =>
+  contentInventory.filter(isPublishable);
+export const hasPublishableItems = (): boolean => getPublishableInventory().length > 0;
+
 export interface ContentGap {
   kind: ContentKind;
   description: string;
