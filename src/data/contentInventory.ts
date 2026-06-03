@@ -87,3 +87,28 @@ export const getCollectionCandidates = (): CollectionCandidate[] =>
   contentInventory
     .map(getCollectionCandidate)
     .filter((item): item is CollectionCandidate => item !== null);
+
+export interface InventoryListItem extends ContentInventoryItem {
+  collection: AstroCollectionName;
+  listPath: string;
+  plannedDetailPath: string;
+}
+
+export const toInventoryListItem = (
+  item: ContentInventoryItem,
+): InventoryListItem => {
+  const collection = KIND_TO_COLLECTION[item.kind];
+  return {
+    ...item,
+    collection,
+    listPath: `/${collection}`,
+    plannedDetailPath: `/${collection}/${item.id}`,
+  };
+};
+
+export const getInventoryListItems = (): InventoryListItem[] =>
+  contentInventory.map(toInventoryListItem);
+
+export const getPublishableInventoryListItems = (): InventoryListItem[] =>
+  getPublishableInventory().map(toInventoryListItem);
+
