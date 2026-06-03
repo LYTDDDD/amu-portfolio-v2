@@ -57,3 +57,33 @@ export const contentGaps: readonly ContentGap[] = [
     description: "Real source materials and content drafts are still needed before publication.",
   },
 ];
+
+export type AstroCollectionName = "work" | "explorations" | "notes";
+
+export const KIND_TO_COLLECTION: Record<ContentKind, AstroCollectionName> = {
+  "work": "work",
+  "exploration": "explorations",
+  "note": "notes",
+};
+
+export interface CollectionCandidate extends ContentInventoryItem {
+  collection: AstroCollectionName;
+}
+
+export const getCollectionCandidate = (
+  item: ContentInventoryItem,
+): CollectionCandidate | null => {
+  if (!isPublishable(item)) {
+    return null;
+  }
+
+  return {
+    ...item,
+    collection: KIND_TO_COLLECTION[item.kind],
+  };
+};
+
+export const getCollectionCandidates = (): CollectionCandidate[] =>
+  contentInventory
+    .map(getCollectionCandidate)
+    .filter((item): item is CollectionCandidate => item !== null);
